@@ -1,0 +1,12 @@
+---
+description: Quy ước nội dung và văn phong cho repo SKILLAI
+globs: "**/*"
+alwaysApply: true
+---
+
+# SKILLAI — quy ước
+
+- Không dùng emoji, icon trang trí, hay ký hiệu kiểu icon trong markdown (checklist dùng chữ: PASS, FAIL, PARTIAL, NEEDS REVISION; anti-pattern dùng tiền tố [BAD] hoặc "Wrong:").
+- Ưu tiên cấu trúc thư mục làm ngữ cảnh: `references/`, `scripts/`, `templates/`, `skills/`, `docs/`, `lessons/` — tránh một file SKILL.md quá dài khi có thể tách.
+- Tác vụ không trivial: lập kế hoạch có cả bước verify; có bằng chứng (test, log, hoặc mô phỏng) trước khi coi là xong.
+- Chi tiết playbook: `docs/agent-playbook.md`.

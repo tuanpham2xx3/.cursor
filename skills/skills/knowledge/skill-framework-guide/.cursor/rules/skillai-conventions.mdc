@@ -1,0 +1,13 @@
+---
+description: Quy uoc noi dung va van phong cho skill skill-framework-guide. Khong dung emoji, icon trang tri. Checklist: PASS, FAIL, PARTIAL, NEEDS REVISION. Anti-pattern: [BAD] hoac "Wrong:".
+globs: "**/*"
+alwaysApply: true
+---
+
+# skill-framework-guide — quy uoc
+
+- Khong dung emoji, icon trang tri, hay ky hieu kieu icon trong bat ky markdown nao cua skill nay.
+- Checklist: PASS, FAIL, PARTIAL, NEEDS REVISION.
+- Anti-pattern: tien to [BAD] hoac "Wrong:", khong dung ky hieu Unicode.
+- Tat ca skill duoc tao theo framework nay deu phai co quy uoc nay trong `.cursor/rules/` ben trong.
+- Tac vu khong trivial: lap ke hoach co buoc verify; co bang chung (test, log, mo phong) truoc khi coi la xong.

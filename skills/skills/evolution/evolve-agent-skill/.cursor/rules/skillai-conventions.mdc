@@ -1,0 +1,14 @@
+---
+description: Quy uoc noi dung va van phong cho skill evolve-agent-skill. Khong dung emoji, icon trang tri. Checklist: PASS, FAIL, PARTIAL, NEEDS REVISION. Anti-pattern: [BAD] hoac "Wrong:".
+globs: "**/*"
+alwaysApply: true
+---
+
+# evolve-agent-skill — quy uoc
+
+- Khong dung emoji, icon trang tri, hay ky hieu kieu icon trong bat ky markdown nao cua skill nay.
+- Trang thai vu parallax: HANDLED, NEEDS_FIX, WORKAROUND — khong dung emoji.
+- Checklist: PASS, FAIL, PARTIAL, NEEDS REVISION.
+- Anti-pattern: tien to [BAD] hoac "Wrong:", khong dung ky hieu Unicode.
+- Muc do nghiem trong: CRITICAL, HIGH, MEDIUM, LOW — khong dung icon cam xuc.
+- Tac vu khong trivial: lap ke hoach co buoc verify; co bang chung (test, log, mo phong) truoc khi coi la xong.

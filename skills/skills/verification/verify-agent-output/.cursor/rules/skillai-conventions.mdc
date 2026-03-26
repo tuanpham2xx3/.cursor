@@ -1,0 +1,13 @@
+---
+description: Quy uoc noi dung va van phong cho skill verify-agent-output. Khong dung emoji, icon trang tri. Checklist: PASS, FAIL, PARTIAL, NEEDS REVISION. Anti-pattern: [BAD] hoac "Wrong:".
+globs: "**/*"
+alwaysApply: true
+---
+
+# verify-agent-output — quy uoc
+
+- Khong dung emoji, icon trang tri, hay ky hieu kieu icon trong bat ky markdown nao cua skill nay.
+- Ket qua verification: PASS, FAIL, PARTIAL, NEEDS REVISION — khong dung emoji.
+- Anti-pattern: tien to [BAD] hoac "Wrong:", khong dung ky hieu Unicode.
+- Checklist trong verification reports deu phai dung nhan chu, khong dung ky hieu cam xuc.
+- Tac vu khong trivial: lap ke hoach co buoc verify; co bang chung (test, log, mo phong) truoc khi coi la xong.
